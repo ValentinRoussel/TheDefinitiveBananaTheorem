@@ -1,0 +1,9 @@
+{
+  "name": "the-banana-theorem",
+  "private": true,
+  "version": "3.1.0",
+  "type": "module",
+  "scripts": {
+    "catalog": "node scripts/generate-catalog.mjs"
+  }
+}
